@@ -74,7 +74,7 @@ depth, never a target: never collapse whitespace, dissolve a list into a paragra
 - Contested evidence: teach the disagreement (map section "Teach the disagreement"); never resolve it.
 - Citations in the exact form of the map's appendix; anything marked [R] is "reported". Never quote
   "60-80% waste" or "under 4%" for PagedAttention: they are not in the paper.
-- NEVER "draw" or "draws". Default to English words.
+- Describe chance in plain words. Default to English words.
 - Running case: "Constructed Kiln example" in the intro lede and wherever Kiln's numbers appear.
   People: Maya (platform engineer), Theo (product lead). Never real companies as Kiln.
 - Titles, widget ids and class names must not collide with siblings. Avoid case names Larkline,
